@@ -19,3 +19,26 @@ e.g. building_200
 Buildings need child GameObjects with specific names to tell the game how to use the building prefab.
 * `Main_L1` - active state for Level 1
 * `Construction_L1` - construction state for Level 1
+
+## Buildings
+
+### Name Prefix
+`building_`
+e.g. building_200
+
+### Content
+Buildings need child GameObjects with specific names to tell the game how to use the building prefab.
+* `Main_L1` - active state for Level 1
+* `Construction_L1` - construction state for Level 1
+
+## Resources
+
+### Name Prefix
+`resource_`
+e.g. resource_200
+
+## Animals
+
+### Name Prefix
+`animal_`
+e.g. animal_200
