@@ -20,16 +20,18 @@ Buildings need child GameObjects with specific names to tell the game how to use
 * `Main_L1` - active state for Level 1
 * `Construction_L1` - construction state for Level 1
 
-## Buildings
+## Boats
 
 ### Name Prefix
-`building_`
-e.g. building_200
+`boat_`
+e.g. boat_200
 
 ### Content
-Buildings need child GameObjects with specific names to tell the game how to use the building prefab.
-* `Main_L1` - active state for Level 1
-* `Construction_L1` - construction state for Level 1
+Boats need child GameObjects with specific names to tell the game how to use the boat prefab.
+* `Main` - active state
+* `Construction` - construction state
+* `ResourceHolder` - location for resource storage
+* `UnitHolder` - location for the captainbot to stand
 
 ## Resources
 
